@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+scikit-learn
+pandas
+Pillow
+python-multipart
+deepface
+transformers
+torch
+tensorflow
+requests
+loguru
+python-dotenv
+starlette
